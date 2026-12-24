@@ -1,0 +1,36 @@
+Removed Pin From Net: NetName=+3V3 Pin=J2-1
+Removed Pin From Net: NetName=GND Pin=J2-6
+Add Component: Footprint Not Found Capacitor_0603
+Add Component: Footprint Not Found Capacitor_0603
+Add Component: Footprint Not Found Capacitor_0603
+Add Component: Footprint Not Found Capacitor_0603
+Add Component: Footprint Not Found 2 Test Pad
+Add Component: Footprint Not Found 2 Test Pad
+Add Component: Footprint Not Found 2 Test Pad
+Add Component: Footprint Not Found 2 Test Pad
+Add Pin To Net: Unknown Pin: Pin C28-1
+Add Pin To Net: Unknown Pin: Pin C28-2
+Add Pin To Net: Unknown Pin: Pin C29-1
+Add Pin To Net: Unknown Pin: Pin C29-2
+Add Pin To Net: Unknown Pin: Pin C30-1
+Add Pin To Net: Unknown Pin: Pin C30-2
+Add Pin To Net: Unknown Pin: Pin C31-1
+Add Pin To Net: Unknown Pin: Pin C31-2
+Added Pin To Net: NetName=GND Pin=J2-1
+Added Pin To Net: NetName=+3V3 Pin=J2-6
+Add Pin To Net: Unknown Pin: Pin TP1-1
+Add Pin To Net: Unknown Pin: Pin TP1-2
+Add Pin To Net: Unknown Pin: Pin TP2-1
+Add Pin To Net: Unknown Pin: Pin TP2-2
+Add Pin To Net: Unknown Pin: Pin TP6-1
+Add Pin To Net: Unknown Pin: Pin TP6-2
+Add Pin To Net: Unknown Pin: Pin TP7-1
+Add Pin To Net: Unknown Pin: Pin TP7-2
+Add Class Member: Failed to add class member : Component C28 4u7
+Add Class Member: Failed to add class member : Component C29 4u7
+Add Class Member: Failed to add class member : Component C30 4u7
+Add Class Member: Failed to add class member : Component C31 4u7
+Add Class Member: Failed to add class member : Component TP1 2 Test Pad
+Add Class Member: Failed to add class member : Component TP2 2 Test Pad
+Add Class Member: Failed to add class member : Component TP6 2 Test Pad
+Add Class Member: Failed to add class member : Component TP7 2 Test Pad

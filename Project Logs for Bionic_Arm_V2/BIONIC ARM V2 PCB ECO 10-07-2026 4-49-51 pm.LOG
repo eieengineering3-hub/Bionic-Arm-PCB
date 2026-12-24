@@ -1,0 +1,27 @@
+Removed Pin From Net: NetName=+3V3 Pin=J9-1
+Removed Pin From Net: NetName=GND Pin=J9-2
+Removed Pin From Net: NetName=+3V3 Pin=J10-1
+Removed Pin From Net: NetName=GND Pin=J10-2
+Removed Pin From Net: NetName=+3V3 Pin=J11-1
+Removed Pin From Net: NetName=GND Pin=J11-2
+Removed Member From Class: ClassName=Peripheral Member=J9
+Removed Member From Class: ClassName=Peripheral Member=J10
+Removed Member From Class: ClassName=Peripheral Member=J11
+Added Component: Designator=TP11(2 Test Pad)
+Add component (AddParameter): Name = "Item Type"; Value = "Test Point"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Part Number"; Value = "2 Test Pad"; VariantName = "[No Variations]"
+Added Component: Designator=TP12(2 Test Pad)
+Add component (AddParameter): Name = "Item Type"; Value = "Test Point"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Part Number"; Value = "2 Test Pad"; VariantName = "[No Variations]"
+Added Component: Designator=TP13(2 Test Pad)
+Add component (AddParameter): Name = "Item Type"; Value = "Test Point"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Part Number"; Value = "2 Test Pad"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=+3V3 Pin=TP11-1
+Added Pin To Net: NetName=GND Pin=TP11-2
+Added Pin To Net: NetName=+3V3 Pin=TP12-1
+Added Pin To Net: NetName=GND Pin=TP12-2
+Added Pin To Net: NetName=+3V3 Pin=TP13-1
+Added Pin To Net: NetName=GND Pin=TP13-2
+Added Member To Class: ClassName=Peripheral Member=Component TP11 2 Test Pad
+Added Member To Class: ClassName=Peripheral Member=Component TP12 2 Test Pad
+Added Member To Class: ClassName=Peripheral Member=Component TP13 2 Test Pad

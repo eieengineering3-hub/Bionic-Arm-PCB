@@ -1,0 +1,418 @@
+Added Pin To Net: NetName=FEEDBACK Pin=C1-1
+Added Pin To Net: NetName=+5V Pin=C1-2
+Added Pin To Net: NetName=GND Pin=C2-1
+Added Pin To Net: NetName=VCC Pin=C2-2
+Added Pin To Net: NetName=GND Pin=C3-1
+Added Pin To Net: NetName=VCC Pin=C3-2
+Added Pin To Net: NetName=GND Pin=C4-1
+Added Pin To Net: NetName=+5V Pin=C4-2
+Added Pin To Net: NetName=GND Pin=C5-1
+Added Pin To Net: NetName=+5V Pin=C5-2
+Added Pin To Net: NetName=GND Pin=C6-1
+Added Pin To Net: NetName=+3V3 Pin=C6-2
+Added Pin To Net: NetName=GND Pin=C7-1
+Added Pin To Net: NetName=+5V Pin=C7-2
+Added Pin To Net: NetName=GND Pin=C8-1
+Added Pin To Net: NetName=+3V3 Pin=C8-2
+Added Pin To Net: NetName=GND Pin=C9-1
+Added Pin To Net: NetName=+3V3 Pin=C9-2
+Added Pin To Net: NetName=GND Pin=C10-1
+Added Pin To Net: NetName=+3V3 Pin=C10-2
+Added Pin To Net: NetName=IO0 Pin=C11-1
+Added Pin To Net: NetName=GND Pin=C11-2
+Added Pin To Net: NetName=EN Pin=C12-1
+Added Pin To Net: NetName=GND Pin=C12-2
+Added Pin To Net: NetName=GND Pin=C13-1
+Added Pin To Net: NetName=+5V Pin=C13-2
+Added Pin To Net: NetName=GND Pin=C14-1
+Added Pin To Net: NetName=+5V Pin=C14-2
+Added Pin To Net: NetName=GND Pin=C15-1
+Added Pin To Net: NetName=+5V Pin=C15-2
+Added Pin To Net: NetName=CPL_1 Pin=C16-1
+Added Pin To Net: NetName=CPH_1 Pin=C16-2
+Added Pin To Net: NetName=CPL_2 Pin=C17-1
+Added Pin To Net: NetName=CPH_2 Pin=C17-2
+Added Pin To Net: NetName=CPL_3 Pin=C18-1
+Added Pin To Net: NetName=CPH_3 Pin=C18-2
+Added Pin To Net: NetName=GND Pin=C19-1
+Added Pin To Net: NetName=+5V_1 Pin=C19-2
+Added Pin To Net: NetName=GND Pin=C20-1
+Added Pin To Net: NetName=+5V_1 Pin=C20-2
+Added Pin To Net: NetName=GND Pin=C21-1
+Added Pin To Net: NetName=+5V_1 Pin=C21-2
+Added Pin To Net: NetName=GND Pin=C22-1
+Added Pin To Net: NetName=+5V_2 Pin=C22-2
+Added Pin To Net: NetName=GND Pin=C23-1
+Added Pin To Net: NetName=+5V_2 Pin=C23-2
+Added Pin To Net: NetName=GND Pin=C24-1
+Added Pin To Net: NetName=+5V_2 Pin=C24-2
+Added Pin To Net: NetName=GND Pin=C25-1
+Added Pin To Net: NetName=+5V_3 Pin=C25-2
+Added Pin To Net: NetName=GND Pin=C26-1
+Added Pin To Net: NetName=+5V_3 Pin=C26-2
+Added Pin To Net: NetName=GND Pin=C27-1
+Added Pin To Net: NetName=+5V_3 Pin=C27-2
+Added Pin To Net: NetName=GND Pin=J1-1
+Added Pin To Net: NetName=VIN Pin=J1-2
+Added Pin To Net: NetName=SW Pin=L1-1
+Added Pin To Net: NetName=+5V Pin=L1-2
+Added Pin To Net: NetName=+5V Pin=LED1-1
+Added Pin To Net: NetName=LED_RES Pin=LED1-2
+Added Pin To Net: NetName=NetQ1_1 Pin=Q1-1
+Added Pin To Net: NetName=VIN Pin=Q1-2
+Added Pin To Net: NetName=VCC Pin=Q1-3
+Added Pin To Net: NetName=+5V Pin=R1-1
+Added Pin To Net: NetName=PG Pin=R1-2
+Added Pin To Net: NetName=FEEDBACK Pin=R2-1
+Added Pin To Net: NetName=+5V Pin=R2-2
+Added Pin To Net: NetName=BUCK_EN Pin=R3-1
+Added Pin To Net: NetName=VCC Pin=R3-2
+Added Pin To Net: NetName=GND Pin=R4-1
+Added Pin To Net: NetName=NetQ1_1 Pin=R4-2
+Added Pin To Net: NetName=LED_RES Pin=R5-1
+Added Pin To Net: NetName=GND Pin=R5-2
+Added Pin To Net: NetName=GND Pin=R6-1
+Added Pin To Net: NetName=FEEDBACK Pin=R6-2
+Added Pin To Net: NetName=GND Pin=R7-1
+Added Pin To Net: NetName=BUCK_EN Pin=R7-2
+Added Pin To Net: NetName=IO0 Pin=R8-1
+Added Pin To Net: NetName=+3V3 Pin=R8-2
+Added Pin To Net: NetName=EN Pin=R9-1
+Added Pin To Net: NetName=+3V3 Pin=R9-2
+Added Pin To Net: NetName=SDA Pin=R10-1
+Added Pin To Net: NetName=+3V3 Pin=R10-2
+Added Pin To Net: NetName=SCL Pin=R11-1
+Added Pin To Net: NetName=+3V3 Pin=R11-2
+Added Pin To Net: NetName=+5V_2 Pin=R12-1
+Added Pin To Net: NetName=+5V Pin=R12-2
+Added Pin To Net: NetName=+5V_1 Pin=R13-1
+Added Pin To Net: NetName=+5V Pin=R13-2
+Added Pin To Net: NetName=+5V_3 Pin=R14-1
+Added Pin To Net: NetName=+5V Pin=R14-2
+Added Pin To Net: NetName=IPROPI_1 Pin=R15-1
+Added Pin To Net: NetName=GND Pin=R15-2
+Added Pin To Net: NetName=IPROPI_2 Pin=R16-1
+Added Pin To Net: NetName=GND Pin=R16-2
+Added Pin To Net: NetName=IPROPI_3 Pin=R17-1
+Added Pin To Net: NetName=GND Pin=R17-2
+Added Pin To Net: NetName=VREF_1 Pin=R18-1
+Added Pin To Net: NetName=+5V Pin=R18-2
+Added Pin To Net: NetName=VREF_2 Pin=R19-1
+Added Pin To Net: NetName=+5V Pin=R19-2
+Added Pin To Net: NetName=VREF_3 Pin=R20-1
+Added Pin To Net: NetName=+5V Pin=R20-2
+Added Pin To Net: NetName=GND Pin=R21-1
+Added Pin To Net: NetName=VREF_1 Pin=R21-2
+Added Pin To Net: NetName=GND Pin=R22-1
+Added Pin To Net: NetName=VREF_2 Pin=R22-2
+Added Pin To Net: NetName=GND Pin=R23-1
+Added Pin To Net: NetName=VREF_3 Pin=R23-2
+Added Pin To Net: NetName=GND Pin=R24-1
+Added Pin To Net: NetName=IMODE Pin=R24-2
+Added Pin To Net: NetName=GND Pin=R25-1
+Added Pin To Net: NetName=IMODE Pin=R25-2
+Added Pin To Net: NetName=GND Pin=R26-1
+Added Pin To Net: NetName=IMODE Pin=R26-2
+Added Pin To Net: NetName=FSR_1 Pin=R27-1
+Added Pin To Net: NetName=GND Pin=R27-2
+Added Pin To Net: NetName=FSR_2 Pin=R28-1
+Added Pin To Net: NetName=GND Pin=R28-2
+Added Pin To Net: NetName=FSR_3 Pin=R29-1
+Added Pin To Net: NetName=GND Pin=R29-2
+Added Pin To Net: NetName=+5V Pin=SB1-1
+Added Pin To Net: NetName=A0_2 Pin=SB1-2
+Added Pin To Net: NetName=GND Pin=SB1-3
+Added Pin To Net: NetName=+5V Pin=SB2-1
+Added Pin To Net: NetName=A0_1 Pin=SB2-2
+Added Pin To Net: NetName=GND Pin=SB2-3
+Added Pin To Net: NetName=+5V Pin=SB3-1
+Added Pin To Net: NetName=A0_3 Pin=SB3-2
+Added Pin To Net: NetName=GND Pin=SB3-3
+Added Pin To Net: NetName=+5V Pin=SB4-1
+Added Pin To Net: NetName=A1_2 Pin=SB4-2
+Added Pin To Net: NetName=GND Pin=SB4-3
+Added Pin To Net: NetName=+5V Pin=SB5-1
+Added Pin To Net: NetName=A1_1 Pin=SB5-2
+Added Pin To Net: NetName=GND Pin=SB5-3
+Added Pin To Net: NetName=+5V Pin=SB6-1
+Added Pin To Net: NetName=A1_3 Pin=SB6-2
+Added Pin To Net: NetName=GND Pin=SB6-3
+Added Pin To Net: NetName=IO0 Pin=SW1-1
+Added Pin To Net: NetName=IO0 Pin=SW1-2
+Added Pin To Net: NetName=GND Pin=SW1-3
+Added Pin To Net: NetName=GND Pin=SW1-4
+Added Pin To Net: NetName=EN Pin=SW2-1
+Added Pin To Net: NetName=EN Pin=SW2-2
+Added Pin To Net: NetName=GND Pin=SW2-3
+Added Pin To Net: NetName=GND Pin=SW2-4
+Added Pin To Net: NetName=+3V3 Pin=TP1-1
+Added Pin To Net: NetName=EN Pin=TP1-2
+Added Pin To Net: NetName=TX0 Pin=TP1-3
+Added Pin To Net: NetName=RX0 Pin=TP2-1
+Added Pin To Net: NetName=IO0 Pin=TP2-2
+Added Pin To Net: NetName=GND Pin=TP2-3
+Added Pin To Net: NetName=OUT_1 Pin=TP3-1
+Added Pin To Net: NetName=OUT_2 Pin=TP3-2
+Added Pin To Net: NetName=OUT_3 Pin=TP4-1
+Added Pin To Net: NetName=OUT_4 Pin=TP4-2
+Added Pin To Net: NetName=OUT_5 Pin=TP5-1
+Added Pin To Net: NetName=OUT_6 Pin=TP5-2
+Added Pin To Net: NetName=+5V Pin=TP6-1
+Added Pin To Net: NetName=GND Pin=TP6-2
+Added Pin To Net: NetName=LCD_1 Pin=TP6-3
+Added Pin To Net: NetName=+5V Pin=TP7-1
+Added Pin To Net: NetName=EMG_1 Pin=TP7-2
+Added Pin To Net: NetName=GND Pin=TP7-3
+Added Pin To Net: NetName=+5V Pin=TP8-1
+Added Pin To Net: NetName=SERVO_1 Pin=TP8-2
+Added Pin To Net: NetName=GND Pin=TP8-3
+Added Pin To Net: NetName=LCD_2 Pin=TP9-1
+Added Pin To Net: NetName=LCD_3 Pin=TP9-2
+Added Pin To Net: NetName=GND Pin=TP9-3
+Added Pin To Net: NetName=+5V Pin=TP10-1
+Added Pin To Net: NetName=SERVO_2 Pin=TP10-2
+Added Pin To Net: NetName=GND Pin=TP10-3
+Added Pin To Net: NetName=+3V3 Pin=TP11-1
+Added Pin To Net: NetName=FSR_1 Pin=TP11-2
+Added Pin To Net: NetName=+3V3 Pin=TP12-1
+Added Pin To Net: NetName=FSR_2 Pin=TP12-2
+Added Pin To Net: NetName=+3V3 Pin=TP13-1
+Added Pin To Net: NetName=FSR_3 Pin=TP13-2
+Added Pin To Net: NetName=VCC Pin=U1-1
+Added Pin To Net: NetName=SW Pin=U1-2
+Added Pin To Net: NetName=GND Pin=U1-3
+Added Pin To Net: NetName=PG Pin=U1-4
+Added Pin To Net: NetName=BUCK_EN Pin=U1-5
+Added Pin To Net: NetName=FEEDBACK Pin=U1-6
+Added Pin To Net: NetName=GND Pin=U2-1
+Added Pin To Net: NetName=+3V3 Pin=U2-2
+Added Pin To Net: NetName=+5V Pin=U2-3
+Added Pin To Net: NetName=+3V3 Pin=U2-4
+Added Pin To Net: NetName=GND Pin=U3-1
+Added Pin To Net: NetName=GND Pin=U3-2
+Added Pin To Net: NetName=+3V3 Pin=U3-3
+Added Pin To Net: NetName=IO0 Pin=U3-4
+Added Pin To Net: NetName=FSR_1 Pin=U3-5
+Added Pin To Net: NetName=FSR_2 Pin=U3-6
+Added Pin To Net: NetName=FSR_3 Pin=U3-8
+Added Pin To Net: NetName=EN_1 Pin=U3-9
+Added Pin To Net: NetName=PH_1 Pin=U3-10
+Added Pin To Net: NetName=FAULT_1 Pin=U3-11
+Added Pin To Net: NetName=EN_2 Pin=U3-12
+Added Pin To Net: NetName=PH_2 Pin=U3-13
+Added Pin To Net: NetName=FAULT_2 Pin=U3-14
+Added Pin To Net: NetName=EN_3 Pin=U3-15
+Added Pin To Net: NetName=PH_3 Pin=U3-16
+Added Pin To Net: NetName=FAULT_3 Pin=U3-17
+Added Pin To Net: NetName=SDA Pin=U3-18
+Added Pin To Net: NetName=SCL Pin=U3-19
+Added Pin To Net: NetName=SERVO_1 Pin=U3-20
+Added Pin To Net: NetName=SERVO_2 Pin=U3-21
+Added Pin To Net: NetName=EMG_1 Pin=U3-22
+Added Pin To Net: NetName=LCD_1 Pin=U3-23
+Added Pin To Net: NetName=LCD_2 Pin=U3-24
+Added Pin To Net: NetName=LCD_3 Pin=U3-25
+Added Pin To Net: NetName=ALERT_3 Pin=U3-28
+Added Pin To Net: NetName=ALERT_2 Pin=U3-29
+Added Pin To Net: NetName=ALERT_1 Pin=U3-30
+Added Pin To Net: NetName=TX0 Pin=U3-39
+Added Pin To Net: NetName=RX0 Pin=U3-40
+Added Pin To Net: NetName=GND Pin=U3-42
+Added Pin To Net: NetName=GND Pin=U3-43
+Added Pin To Net: NetName=EN Pin=U3-45
+Added Pin To Net: NetName=GND Pin=U3-46
+Added Pin To Net: NetName=GND Pin=U3-47
+Added Pin To Net: NetName=GND Pin=U3-48
+Added Pin To Net: NetName=GND Pin=U3-49
+Added Pin To Net: NetName=GND Pin=U3-50
+Added Pin To Net: NetName=GND Pin=U3-51
+Added Pin To Net: NetName=GND Pin=U3-52
+Added Pin To Net: NetName=GND Pin=U3-53
+Added Pin To Net: NetName=GND Pin=U3-54
+Added Pin To Net: NetName=GND Pin=U3-55
+Added Pin To Net: NetName=GND Pin=U3-56
+Added Pin To Net: NetName=GND Pin=U3-57
+Added Pin To Net: NetName=GND Pin=U3-58
+Added Pin To Net: NetName=GND Pin=U3-59
+Added Pin To Net: NetName=GND Pin=U3-60
+Added Pin To Net: NetName=GND Pin=U3-61
+Added Pin To Net: NetName=GND Pin=U3-62
+Added Pin To Net: NetName=GND Pin=U3-63
+Added Pin To Net: NetName=GND Pin=U3-64
+Added Pin To Net: NetName=GND Pin=U3-65
+Added Pin To Net: NetName=GND Pin=U3-66
+Added Pin To Net: NetName=GND Pin=U3-67
+Added Pin To Net: NetName=GND Pin=U3-68
+Added Pin To Net: NetName=GND Pin=U3-69
+Added Pin To Net: NetName=GND Pin=U3-70
+Added Pin To Net: NetName=GND Pin=U3-71
+Added Pin To Net: NetName=GND Pin=U3-72
+Added Pin To Net: NetName=GND Pin=U3-73
+Added Pin To Net: NetName=A1_2 Pin=U4-1
+Added Pin To Net: NetName=A0_2 Pin=U4-2
+Added Pin To Net: NetName=ALERT_2 Pin=U4-3
+Added Pin To Net: NetName=SDA Pin=U4-4
+Added Pin To Net: NetName=SCL Pin=U4-5
+Added Pin To Net: NetName=+5V Pin=U4-6
+Added Pin To Net: NetName=GND Pin=U4-7
+Added Pin To Net: NetName=+5V_2 Pin=U4-8
+Added Pin To Net: NetName=+5V_2 Pin=U4-9
+Added Pin To Net: NetName=+5V Pin=U4-10
+Added Pin To Net: NetName=A1_1 Pin=U5-1
+Added Pin To Net: NetName=A0_1 Pin=U5-2
+Added Pin To Net: NetName=ALERT_1 Pin=U5-3
+Added Pin To Net: NetName=SDA Pin=U5-4
+Added Pin To Net: NetName=SCL Pin=U5-5
+Added Pin To Net: NetName=+5V Pin=U5-6
+Added Pin To Net: NetName=GND Pin=U5-7
+Added Pin To Net: NetName=+5V_1 Pin=U5-8
+Added Pin To Net: NetName=+5V_1 Pin=U5-9
+Added Pin To Net: NetName=+5V Pin=U5-10
+Added Pin To Net: NetName=A1_3 Pin=U6-1
+Added Pin To Net: NetName=A0_3 Pin=U6-2
+Added Pin To Net: NetName=ALERT_3 Pin=U6-3
+Added Pin To Net: NetName=SDA Pin=U6-4
+Added Pin To Net: NetName=SCL Pin=U6-5
+Added Pin To Net: NetName=+5V Pin=U6-6
+Added Pin To Net: NetName=GND Pin=U6-7
+Added Pin To Net: NetName=+5V_3 Pin=U6-8
+Added Pin To Net: NetName=+5V_3 Pin=U6-9
+Added Pin To Net: NetName=+5V Pin=U6-10
+Added Pin To Net: NetName=+5V Pin=U7-1
+Added Pin To Net: NetName=FAULT_1 Pin=U7-2
+Added Pin To Net: NetName=VREF_1 Pin=U7-3
+Added Pin To Net: NetName=IPROPI_1 Pin=U7-4
+Added Pin To Net: NetName=IMODE Pin=U7-5
+Added Pin To Net: NetName=OUT_1 Pin=U7-6
+Added Pin To Net: NetName=GND Pin=U7-7
+Added Pin To Net: NetName=OUT_2 Pin=U7-8
+Added Pin To Net: NetName=+5V_1 Pin=U7-9
+Added Pin To Net: NetName=+5V_1 Pin=U7-10
+Added Pin To Net: NetName=CPH_1 Pin=U7-11
+Added Pin To Net: NetName=CPL_1 Pin=U7-12
+Added Pin To Net: NetName=GND Pin=U7-13
+Added Pin To Net: NetName=GND Pin=U7-14
+Added Pin To Net: NetName=EN_1 Pin=U7-15
+Added Pin To Net: NetName=PH_1 Pin=U7-16
+Added Pin To Net: NetName=+5V Pin=U8-1
+Added Pin To Net: NetName=FAULT_2 Pin=U8-2
+Added Pin To Net: NetName=VREF_2 Pin=U8-3
+Added Pin To Net: NetName=IPROPI_2 Pin=U8-4
+Added Pin To Net: NetName=IMODE Pin=U8-5
+Added Pin To Net: NetName=OUT_3 Pin=U8-6
+Added Pin To Net: NetName=GND Pin=U8-7
+Added Pin To Net: NetName=OUT_4 Pin=U8-8
+Added Pin To Net: NetName=+5V_2 Pin=U8-9
+Added Pin To Net: NetName=+5V_2 Pin=U8-10
+Added Pin To Net: NetName=CPH_2 Pin=U8-11
+Added Pin To Net: NetName=CPL_2 Pin=U8-12
+Added Pin To Net: NetName=GND Pin=U8-13
+Added Pin To Net: NetName=GND Pin=U8-14
+Added Pin To Net: NetName=EN_2 Pin=U8-15
+Added Pin To Net: NetName=PH_2 Pin=U8-16
+Added Pin To Net: NetName=+5V Pin=U9-1
+Added Pin To Net: NetName=FAULT_3 Pin=U9-2
+Added Pin To Net: NetName=VREF_3 Pin=U9-3
+Added Pin To Net: NetName=IPROPI_3 Pin=U9-4
+Added Pin To Net: NetName=IMODE Pin=U9-5
+Added Pin To Net: NetName=OUT_5 Pin=U9-6
+Added Pin To Net: NetName=GND Pin=U9-7
+Added Pin To Net: NetName=OUT_6 Pin=U9-8
+Added Pin To Net: NetName=+5V_3 Pin=U9-9
+Added Pin To Net: NetName=+5V_3 Pin=U9-10
+Added Pin To Net: NetName=CPH_3 Pin=U9-11
+Added Pin To Net: NetName=CPL_3 Pin=U9-12
+Added Pin To Net: NetName=GND Pin=U9-13
+Added Pin To Net: NetName=GND Pin=U9-14
+Added Pin To Net: NetName=EN_3 Pin=U9-15
+Added Pin To Net: NetName=PH_3 Pin=U9-16
+Added Member To Class: ClassName=Power and MCU Member=Component C1 10pF
+Added Member To Class: ClassName=Power and MCU Member=Component C2 22uF
+Added Member To Class: ClassName=Power and MCU Member=Component C3 22uF
+Added Member To Class: ClassName=Power and MCU Member=Component C4 22uF
+Added Member To Class: ClassName=Power and MCU Member=Component C5 22uF
+Added Member To Class: ClassName=Power and MCU Member=Component C6 10uF
+Added Member To Class: ClassName=Power and MCU Member=Component C7 10uF
+Added Member To Class: ClassName=Power and MCU Member=Component C8 22uF
+Added Member To Class: ClassName=Power and MCU Member=Component C9 10uF
+Added Member To Class: ClassName=Power and MCU Member=Component C10 100nF
+Added Member To Class: ClassName=Power and MCU Member=Component C11 100nF
+Added Member To Class: ClassName=Power and MCU Member=Component C12 100nF
+Added Member To Class: ClassName=Peripheral Member=Component C13 100nF
+Added Member To Class: ClassName=Peripheral Member=Component C14 100nF
+Added Member To Class: ClassName=Peripheral Member=Component C15 100nF
+Added Member To Class: ClassName=Peripheral Member=Component C16 22nF
+Added Member To Class: ClassName=Peripheral Member=Component C17 22nF
+Added Member To Class: ClassName=Peripheral Member=Component C18 22nF
+Added Member To Class: ClassName=Peripheral Member=Component C19 4u7
+Added Member To Class: ClassName=Peripheral Member=Component C20 4u7
+Added Member To Class: ClassName=Peripheral Member=Component C21 100nF
+Added Member To Class: ClassName=Peripheral Member=Component C22 4u7
+Added Member To Class: ClassName=Peripheral Member=Component C23 4u7
+Added Member To Class: ClassName=Peripheral Member=Component C24 100nF
+Added Member To Class: ClassName=Peripheral Member=Component C25 4u7
+Added Member To Class: ClassName=Peripheral Member=Component C26 4u7
+Added Member To Class: ClassName=Peripheral Member=Component C27 100nF
+Added Member To Class: ClassName=Power and MCU Member=Component J1 B2B-XH-A(LF)(SN)
+Added Member To Class: ClassName=Power and MCU Member=Component L1 4u7
+Added Member To Class: ClassName=Power and MCU Member=Component LED1 RED
+Added Member To Class: ClassName=Power and MCU Member=Component Q1 AO3407A
+Added Member To Class: ClassName=Power and MCU Member=Component R1 10K
+Added Member To Class: ClassName=Power and MCU Member=Component R2 220k
+Added Member To Class: ClassName=Power and MCU Member=Component R3 121k
+Added Member To Class: ClassName=Power and MCU Member=Component R4 100K
+Added Member To Class: ClassName=Power and MCU Member=Component R5 1K
+Added Member To Class: ClassName=Power and MCU Member=Component R6 30kO
+Added Member To Class: ClassName=Power and MCU Member=Component R7 30kO
+Added Member To Class: ClassName=Power and MCU Member=Component R8 10K
+Added Member To Class: ClassName=Power and MCU Member=Component R9 10K
+Added Member To Class: ClassName=Power and MCU Member=Component R10 4K7
+Added Member To Class: ClassName=Power and MCU Member=Component R11 4K7
+Added Member To Class: ClassName=Peripheral Member=Component R12 20m
+Added Member To Class: ClassName=Peripheral Member=Component R13 20m
+Added Member To Class: ClassName=Peripheral Member=Component R14 20m
+Added Member To Class: ClassName=Peripheral Member=Component R15 2K
+Added Member To Class: ClassName=Peripheral Member=Component R16 2K
+Added Member To Class: ClassName=Peripheral Member=Component R17 2K
+Added Member To Class: ClassName=Peripheral Member=Component R18 10K
+Added Member To Class: ClassName=Peripheral Member=Component R19 10K
+Added Member To Class: ClassName=Peripheral Member=Component R20 10K
+Added Member To Class: ClassName=Peripheral Member=Component R21 15K
+Added Member To Class: ClassName=Peripheral Member=Component R22 15K
+Added Member To Class: ClassName=Peripheral Member=Component R23 15K
+Added Member To Class: ClassName=Peripheral Member=Component R24 20K
+Added Member To Class: ClassName=Peripheral Member=Component R25 20K
+Added Member To Class: ClassName=Peripheral Member=Component R26 20K
+Added Member To Class: ClassName=Peripheral Member=Component R27 10K
+Added Member To Class: ClassName=Peripheral Member=Component R28 10K
+Added Member To Class: ClassName=Peripheral Member=Component R29 10K
+Added Member To Class: ClassName=Peripheral Member=Component SB1 Solder Bridge ON
+Added Member To Class: ClassName=Peripheral Member=Component SB2 Solder Bridge ON
+Added Member To Class: ClassName=Peripheral Member=Component SB3 Solder Bridge ON
+Added Member To Class: ClassName=Peripheral Member=Component SB4 Solder Bridge ON
+Added Member To Class: ClassName=Peripheral Member=Component SB5 Solder Bridge ON
+Added Member To Class: ClassName=Peripheral Member=Component SB6 Solder Bridge ON
+Added Member To Class: ClassName=Power and MCU Member=Component SW1 TS-1187F-1526
+Added Member To Class: ClassName=Power and MCU Member=Component SW2 TS-1187F-1526
+Added Member To Class: ClassName=Power and MCU Member=Component TP1 3 TEST PAD
+Added Member To Class: ClassName=Power and MCU Member=Component TP2 3 TEST PAD
+Added Member To Class: ClassName=Peripheral Member=Component TP3 2 Test Pad
+Added Member To Class: ClassName=Peripheral Member=Component TP4 2 Test Pad
+Added Member To Class: ClassName=Peripheral Member=Component TP5 2 Test Pad
+Added Member To Class: ClassName=Peripheral Member=Component TP6 3 TEST PAD
+Added Member To Class: ClassName=Peripheral Member=Component TP7 3 TEST PAD
+Added Member To Class: ClassName=Peripheral Member=Component TP8 3 TEST PAD
+Added Member To Class: ClassName=Peripheral Member=Component TP9 3 TEST PAD
+Added Member To Class: ClassName=Peripheral Member=Component TP10 3 TEST PAD
+Added Member To Class: ClassName=Peripheral Member=Component TP11 2 Test Pad
+Added Member To Class: ClassName=Peripheral Member=Component TP12 2 Test Pad
+Added Member To Class: ClassName=Peripheral Member=Component TP13 2 Test Pad
+Added Member To Class: ClassName=Power and MCU Member=Component U1 TPS564257DRLR
+Added Member To Class: ClassName=Power and MCU Member=Component U2 AMS1117-3.3
+Added Member To Class: ClassName=Power and MCU Member=Component U3 ESP32-S3-MINI-1-N8
+Added Member To Class: ClassName=Peripheral Member=Component U4 INA226AIDGSR
+Added Member To Class: ClassName=Peripheral Member=Component U5 INA226AIDGSR
+Added Member To Class: ClassName=Peripheral Member=Component U6 INA226AIDGSR
+Added Member To Class: ClassName=Peripheral Member=Component U7 DRV8876RGTR
+Added Member To Class: ClassName=Peripheral Member=Component U8 DRV8876RGTR
+Added Member To Class: ClassName=Peripheral Member=Component U9 DRV8876RGTR

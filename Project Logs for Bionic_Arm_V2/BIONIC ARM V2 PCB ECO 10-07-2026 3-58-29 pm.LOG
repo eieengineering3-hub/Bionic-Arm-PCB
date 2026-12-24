@@ -1,0 +1,4 @@
+Added Component: Designator=TP?(SMD_PAD)
+Add component (AddParameter): Name = "Item Type"; Value = "TEST POINT"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=+5V Pin=TP?-1
+Added Member To Class: ClassName=Power and MCU Member=Component TP? SMD_PAD

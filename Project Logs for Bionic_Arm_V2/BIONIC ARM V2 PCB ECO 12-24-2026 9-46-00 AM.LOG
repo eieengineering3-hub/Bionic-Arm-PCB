@@ -1,0 +1,51 @@
+Removed Pin From Net: NetName=-5V Pin=U10-1
+Removed Pin From Net: NetName=GND Pin=U10-2
+Removed Pin From Net: NetName=+5V Pin=U10-3
+Removed Pin From Net: NetName=+5V Pin=U10-4
+Removed Member From Class: ClassName=Peripheral Member=U10
+Add Component: Footprint Not Found Capacitor_0603
+Add Component: Footprint Not Found Capacitor_0603
+Add Component: Footprint Not Found Capacitor_0603
+Add Component: Footprint Not Found Capacitor_0603
+Add Component: Footprint Not Found 2 Test Pad
+Add Component: Footprint Not Found 2 Test Pad
+Add Component: Footprint Not Found 2 Test Pad
+Add Component: Footprint Not Found 2 Test Pad
+Added Component: Designator=U?(SOT95P280X145-6N)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/LM2776DBVR/Texas+Instruments/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Texas Instruments"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "LM2776DBVR"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "SOT-23-6 Texas Instruments"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/LM2776DBVR/Texas+Instruments/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Add Pin To Net: Unknown Pin: Pin C?-1
+Add Pin To Net: Unknown Pin: Pin C?-1
+Add Pin To Net: Unknown Pin: Pin C?-1
+Add Pin To Net: Unknown Pin: Pin C?-2
+Add Pin To Net: Unknown Pin: Pin C?-2
+Add Pin To Net: Unknown Pin: Pin C?-2
+Add Pin To Net: Unknown Pin: Pin TP1-1
+Add Pin To Net: Unknown Pin: Pin TP1-2
+Add Pin To Net: Unknown Pin: Pin TP2-1
+Add Pin To Net: Unknown Pin: Pin TP2-2
+Add Pin To Net: Unknown Pin: Pin TP6-1
+Add Pin To Net: Unknown Pin: Pin TP6-2
+Add Pin To Net: Unknown Pin: Pin TP7-1
+Add Pin To Net: Unknown Pin: Pin TP7-2
+Added Pin To Net: NetName=-5V Pin=U?-1
+Added Pin To Net: NetName=GND Pin=U?-2
+Added Pin To Net: NetName=+5V Pin=U?-3
+Added Pin To Net: NetName=+5V Pin=U?-4
+Added Pin To Net: NetName=NetC?_1 Pin=U?-6
+Added Net: Name=NetC?_1
+Added Pin To Net: NetName=NetC?_2 Pin=U?-5
+Added Net: Name=NetC?_2
+Add Class Member: Failed to add class member : Component C? 4u7
+Add Class Member: Failed to add class member : Component C? 4u7
+Add Class Member: Failed to add class member : Component C? 4u7
+Add Class Member: Failed to add class member : Component C? 4u7
+Add Class Member: Failed to add class member : Component TP1 2 Test Pad
+Add Class Member: Failed to add class member : Component TP2 2 Test Pad
+Add Class Member: Failed to add class member : Component TP6 2 Test Pad
+Add Class Member: Failed to add class member : Component TP7 2 Test Pad
+Added Member To Class: ClassName=Power and MCU Member=Component U? LM2776DBVR

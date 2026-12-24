@@ -1,0 +1,9 @@
+Removed Pin From Net: NetName=EN_3 Pin=U3-15
+Removed Pin From Net: NetName=PH_3 Pin=U3-16
+Removed Pin From Net: NetName=FAULT_3 Pin=U3-17
+Removed Pin From Net: NetName=LCD_1 Pin=U3-23
+Removed Pin From Net: NetName=LCD_2 Pin=U3-24
+Removed Pin From Net: NetName=LCD_3 Pin=U3-25
+Added Pin To Net: NetName=EN_3 Pin=U3-23
+Added Pin To Net: NetName=PH_3 Pin=U3-24
+Added Pin To Net: NetName=FAULT_3 Pin=U3-25

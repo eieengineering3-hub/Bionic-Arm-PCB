@@ -1,0 +1,9 @@
+Added Pin To Net: NetName=IMODE_1 Pin=R24-2
+Added Pin To Net: NetName=IMODE_1 Pin=U7-5
+Added Net: Name=IMODE_1
+Added Pin To Net: NetName=IMODE_2 Pin=R25-2
+Added Pin To Net: NetName=IMODE_2 Pin=U8-5
+Added Net: Name=IMODE_2
+Added Pin To Net: NetName=IMODE_3 Pin=R26-2
+Added Pin To Net: NetName=IMODE_3 Pin=U9-5
+Added Net: Name=IMODE_3

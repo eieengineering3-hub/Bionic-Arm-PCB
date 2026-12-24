@@ -1,0 +1,61 @@
+Removed Pin From Net: NetName=+3V3 Pin=J6-1
+Removed Pin From Net: NetName=FSR_1 Pin=J6-2
+Removed Pin From Net: NetName=GND Pin=J6-S1
+Removed Pin From Net: NetName=GND Pin=J6-S2
+Removed Pin From Net: NetName=+3V3 Pin=J7-1
+Removed Pin From Net: NetName=FSR_2 Pin=J7-2
+Removed Pin From Net: NetName=GND Pin=J7-S1
+Removed Pin From Net: NetName=GND Pin=J7-S2
+Removed Pin From Net: NetName=+3V3 Pin=J8-1
+Removed Pin From Net: NetName=FSR_3 Pin=J8-2
+Removed Pin From Net: NetName=GND Pin=J8-S1
+Removed Pin From Net: NetName=GND Pin=J8-S2
+Removed Member From Class: ClassName=Peripheral Member=J6
+Removed Member From Class: ClassName=Peripheral Member=J7
+Removed Member From Class: ClassName=Peripheral Member=J8
+Add Component: Footprint Not Found Capacitor_0603
+Add Component: Footprint Not Found Capacitor_0603
+Add Component: Footprint Not Found Capacitor_0603
+Add Component: Footprint Not Found Capacitor_0603
+Added Component: Designator=J?(JST_BM04B-SRSS-TB(LF)(SN))
+Add component (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "BM04B-SRSS-TB(LF)(SN)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Add Component: Footprint Not Found 2 Test Pad
+Add Component: Footprint Not Found 2 Test Pad
+Add Component: Footprint Not Found 2 Test Pad
+Add Component: Footprint Not Found 2 Test Pad
+Add Pin To Net: Unknown Pin: Pin C28-1
+Add Pin To Net: Unknown Pin: Pin C28-2
+Add Pin To Net: Unknown Pin: Pin C29-1
+Add Pin To Net: Unknown Pin: Pin C29-2
+Add Pin To Net: Unknown Pin: Pin C30-1
+Add Pin To Net: Unknown Pin: Pin C30-2
+Add Pin To Net: Unknown Pin: Pin C31-1
+Add Pin To Net: Unknown Pin: Pin C31-2
+Added Pin To Net: NetName=+3V3 Pin=J?-1
+Added Pin To Net: NetName=FSR_1 Pin=J?-2
+Added Pin To Net: NetName=FSR_2 Pin=J?-3
+Added Pin To Net: NetName=FSR_3 Pin=J?-4
+Added Pin To Net: NetName=GND Pin=J?-S1
+Added Pin To Net: NetName=GND Pin=J?-S2
+Add Pin To Net: Unknown Pin: Pin TP1-1
+Add Pin To Net: Unknown Pin: Pin TP1-2
+Add Pin To Net: Unknown Pin: Pin TP2-1
+Add Pin To Net: Unknown Pin: Pin TP2-2
+Add Pin To Net: Unknown Pin: Pin TP6-1
+Add Pin To Net: Unknown Pin: Pin TP6-2
+Add Pin To Net: Unknown Pin: Pin TP7-1
+Add Pin To Net: Unknown Pin: Pin TP7-2
+Add Class Member: Failed to add class member : Component C28 4u7
+Add Class Member: Failed to add class member : Component C29 4u7
+Add Class Member: Failed to add class member : Component C30 4u7
+Add Class Member: Failed to add class member : Component C31 4u7
+Added Member To Class: ClassName=Peripheral Member=Component J? BM04B-SRSS
+Add Class Member: Failed to add class member : Component TP1 2 Test Pad
+Add Class Member: Failed to add class member : Component TP2 2 Test Pad
+Add Class Member: Failed to add class member : Component TP6 2 Test Pad
+Add Class Member: Failed to add class member : Component TP7 2 Test Pad

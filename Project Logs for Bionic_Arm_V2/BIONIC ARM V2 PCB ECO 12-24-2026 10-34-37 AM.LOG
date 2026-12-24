@@ -1,0 +1,6 @@
+Added Component: Designator=TP4(2 TEST PAD)
+Add component (AddParameter): Name = "Item Type"; Value = "Test Point"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Part Number"; Value = "2 Test Pad"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=VCC_3 Pin=TP4-1
+Added Pin To Net: NetName=GND Pin=TP4-2
+Added Member To Class: ClassName=Peripheral Member=Component TP4 2 Test Pad

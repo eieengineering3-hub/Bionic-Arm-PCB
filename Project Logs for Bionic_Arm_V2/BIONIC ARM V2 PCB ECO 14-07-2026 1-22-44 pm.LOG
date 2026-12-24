@@ -1,0 +1,4 @@
+Removed Pin From Net: NetName=LCD_2 Pin=TP9-1
+Removed Pin From Net: NetName=LCD_3 Pin=TP9-2
+Added Pin To Net: NetName=LCD_3 Pin=TP9-1
+Added Pin To Net: NetName=LCD_2 Pin=TP9-2
